@@ -82,7 +82,7 @@ Flag when storyteller defaulted to font reduction instead of working through the
 | Overfull hbox | -2 per |
 | Dense slide without spacing fix | -1 per slide |
 
-### Anti-AI-prose deductions (per `.claude/rules/anti-ai-prose.md`, voice profile `slide`)
+### Anti-AI-prose deductions (per `.claude/rules/anti-ai-prose.md`, register profile `slide`; its field conventions in § Register profiles are not flagged)
 
 Slides have less prose than papers, but AI tells stand out more on a projection screen. Score against the rule's catalog with the slide profile (terse, declarative, oral-friendly; tricolons and em-dashes especially overused on slides — hard cap).
 
@@ -100,6 +100,16 @@ Slides have less prose than papers, but AI tells stand out more on a projection 
 **Cap:** Total anti-AI-prose deduction is capped at -15 per talk. Slides have less prose, so the cap is tighter than the paper's -30.
 
 Respect `<!-- anti-ai-ok: <reason> -->` escape comments per the rule.
+
+If the dispatcher passes the path of the author's slide profile (`slides.md`, `.claude/references/voice-profile.md`), do not deduct for the rows in its `carve_out_rows` or for its `signature_vocab` phrases. The floor rows are always deducted.
+
+### Voice conformance (advisory, not scored)
+
+Run only when the dispatcher passes a slide-profile path. Otherwise write the line the dispatcher passed ("Voice: no profile at <path>"), or "Voice: no profile (none passed)".
+- Compare the deck with each section of `slides.md`: titles, bullets, openings, results, math and figures, quirks.
+- List each departure with the slide and the profile line it departs from.
+- Quote the deck, never the profile's examples (privacy rule, ADR-0006).
+- Report it below the score. It never changes the score.
 
 Talk scores are **advisory** — they do not block commits or PRs.
 

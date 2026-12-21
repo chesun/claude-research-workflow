@@ -137,6 +137,7 @@ See `quality.md` for behavioral scoring weights (design 25%, paper 20%, theory 1
 | `/analyze [dataset]` | End-to-end data analysis (Stata 17 primary) |
 | `/write [section]` | Draft paper sections (anti-hedging, notation protocol) |
 | `/humanize [path]` | Strip AI writing patterns from any external-facing doc (paper, slide, README, blog, cover/response letter) |
+| `/voice-profile [build\|audit\|status]` | The author's private voice profiles (papers, slides): build from own work, audit a draft against them |
 | `/review [file/--flag]` | Quality reviews (routes by target: paper, code, peer) |
 | `/challenge [--mode] [file]` | Devil's advocate: `--design`, `--theory`, `--paper`, `--fresh` |
 | `/preregister [study]` | Generate pre-registration (AsPredicted, OSF) |
