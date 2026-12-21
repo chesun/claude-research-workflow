@@ -3,7 +3,7 @@
 ## 1. Orientation survey
 
 - **Read:** `TODO.md`, the ADR index, the plans index and the 2026-09/10 plan headers, the previous log `2026-10-11_hook-launcher-fix-and-theory-brainstorm.md` (§1–§30), the infra-survey synthesis and its review, `README.md`, `CHANGELOG.md`, the branches and worktrees, and auto-memory.
-- **Brief:** `quality_reports/reviews/2026-10-22_repo-catch-up-survey.md`. It supersedes the 2026-10-11 survey, which was moved to `reviews/archive/`. The reviews index and the one session-log link to it were updated.
+- **Brief:** `quality_reports/reviews/archive/2026-10-22_repo-catch-up-survey.md` (superseded 2026-12-21). It supersedes the 2026-10-11 survey, which was moved to `reviews/archive/`. The reviews index and the one session-log link to it were updated.
 - **Git state:** `main` equals `origin/main` at `7ac60cd`, with a clean tree. `behavioral` is at `2c816cf` and pushed.
 - **Memory corrected:** the user memory on the work-machine context, with its index line, still described the Copilot / enterprise-only era. They now match the 2026-09-15 reclassing as a personal repo.
 

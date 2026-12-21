@@ -4,7 +4,7 @@
 **Reviewer:** main session (orientation survey, read-only)
 **Target:** repository state
 **Score:** n/a (orientation)
-**Status:** Active
+**Status:** Superseded by `quality_reports/reviews/2026-12-21_repo-catch-up-survey.md`
 **Supersedes:** `quality_reports/reviews/archive/2026-10-11_repo-catch-up-survey.md`
 
 **Sources read:** `TODO.md` (updated 2026-10-19), `decisions/README.md` (ADR-0001–0005), `quality_reports/plans/INDEX.md` and the headers of the 2026-09 and 2026-10 plans, session log `2026-10-11_hook-launcher-fix-and-theory-brainstorm.md` (§1–§30, through 2026-10-19), `2026-09-22_infra-survey_synthesis.md` and its 2026-09-23 review, `README.md`, `CHANGELOG.md`, git branches and worktrees, auto-memory.

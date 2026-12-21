@@ -1,6 +1,6 @@
 # TODO — claude-research-workflow
 
-Last updated: 2026-11-01
+Last updated: 2026-12-21
 
 Project-wide tracker per `.claude/rules/todo-tracking.md`. Details live in plans and session logs; this file tracks what is left.
 
@@ -10,20 +10,14 @@ Project-wide tracker per `.claude/rules/todo-tracking.md`. Details live in plans
 
 ## Up Next
 
-- [ ] **Copy the proof-rewrite route docs to `behavioral`, BDD and `bdm_bic`** once committed here (Class A: `.claude/skills/theory/SKILL.md`, `.claude/agents/theorist.md`, `templates/theory/blueprint-node.md`; `bdm_bic` has no template). In BDD, wait until the owner's `lem:band` session is committed.
-- [ ] **BDD `lem:band` (checked) points into another node's proof** (red-team r1, 2026-10-28). Line 33 calls the variance identity "its Step 1(ii)", which is a step of lem:martingale-horizon's proof. This is the pronoun form, which the tool does not catch. Owner: rewrite the step from the statement and re-verify, or accept it.
+- [ ] **Copy the proof-rewrite route docs to `behavioral`, BDD and `bdm_bic`** once committed here (Class A: `.claude/skills/theory/SKILL.md`, `.claude/agents/theorist.md`, `templates/theory/blueprint-node.md`; `bdm_bic` has no template). Unblocked: BDD's `lem:band` session is committed and merged (BDD `00fba7d`, 2026-10-29). Can share one hand-sync pass with the voice template copy (Active, part 3).
 - [ ] **card-auditor review point (ADR-0005 item 3):** after five audited nodes, count the auditor's catches and false alarms in the session log; the owner decides whether it stays. Audited so far: 1 (`prop:nstar-interior-ac`, 2026-10-14, FAITHFUL, agreed with the owner).
 
 ## Waiting On
 
 - [ ] **Model-routing experiment read-out** (ADR-0003/0004) — waiting on the voice-preservation build, which ADR-0003 names as the revisit point. Pilot evidence so far: verifier fable vs opus near-identical; opus slightly stricter in calibration round 1 and about twice as fast (session log 2026-10-11 §6). Revisit the `writer` exception after the voice build. Per-review severity counts and fix rounds keep accumulating in the session logs (2026-10-14: §13–§17, all reviewers on fable; no new fable-vs-opus pair).
 
-- [ ] **BDD theory v2 pair: owner merge and sign-off.** The BDD branch `theory-v2-edits` is reviewed, fixed and pushed:
-  - `5289b9d`: the 27 edits;
-  - `53e718f`: the handover docs;
-  - `a93f41b` (2026-10-22): the review round, theorist-critic 86 → 99/100 PASS, seven fixes, 0 overfull hboxes, 53 pages.
-
-  Next, all with the owner: merge the branch into BDD `main` (no rebase), push, read the compiled pair and promote v2 over the canonical filenames. Tracked in BDD's handover plan `quality_reports/plans/2026-10-22_handover-theory-v2-to-jebo.md`, Workstream 1 steps 4–5.
+- [ ] **BDD theory v2 pair: owner sign-off and promotion.** The BDD branch `theory-v2-edits` (review round 86 → 99/100 PASS) was merged into BDD `main` on 2026-10-29 (`00fba7d`) and pushed. Left, with the owner: read the compiled pair and promote v2 over the canonical filenames. Tracked in BDD's `TODO.md` and its handover plan `quality_reports/plans/2026-10-22_handover-theory-v2-to-jebo.md`, Workstream 1 step 5.
 - [ ] **Work-repo fixes** (in a session opened in the consulting repo; prompt given 2026-10-11): guard launchers that trust the Store stub; recognising the `personal` repo class. Pushing from this machine depends on the second.
 - [ ] **BDD `data/PROVENANCE.md` backfill** — IRB, fielding dates, PII status and authorized users need facts only Christina has.
 - [ ] **csac2026 year-specific CLAUDE.md fields** — fill when the 2026 survey specifics are known.
@@ -47,6 +41,9 @@ Project-wide tracker per `.claude/rules/todo-tracking.md`. Details live in plans
 
 ## Done (recent)
 
+- [x] 2026-12-21 — **Laptop caught up and surveyed**: `main` and the private voice repo fast-forwarded to the 2026-11-01 Mac state (`7a5dab4`, `c1a9b73`); bin suites pass; survey `quality_reports/reviews/2026-12-21_repo-catch-up-survey.md`. Session log `2026-12-21_status-survey.md`.
+- [x] 2026-10-29 — **BDD `lem:band` rewritten for the cross-proof rule** (recorded here 2026-12-21, from BDD's git and `TODO.md`): the "its Step 1(ii)" pointer replaced by a derivation from the statement; two blind verifiers PASS; BDD `5759057`, merged to BDD `main` as `00fba7d`.
+
 - [x] 2026-11-01 — **Voice profiles rebuilt** with six new sources (3 unaided papers, 3 decks): `profile.md` new, `slides.md` at 8 talks / 3 papers; "Taking Stock" off the whitelist by the 5/8 rule; slide title style settled by owner rule (claim titles wherever they send a clear message; figures in the main deck, tables and math in the appendix). Session log `2026-10-22_orientation-and-record-backlog.md` §8.
 
 - [x] 2026-11-01 — **Mac worktrees checked**: the Mac clone has no `beh` or `wt-behavioral` entries; its two worktrees (`claude-code-my-workflow-applied-micro`, `-behavioral`) are registered and not prunable, so no repair or prune was needed. `behavioral` fast-forwarded to `cacb58d`.
@@ -54,11 +51,7 @@ Project-wide tracker per `.claude/rules/todo-tracking.md`. Details live in plans
 - [x] 2026-10-28 — **`verify-input` refuses a proof that points into another node's proof** (proof-verifier item 11): steps, cases, "proof/argument of", possessives, read through emphasis and LaTeX; statement parts and own steps allowed; linear time. Reviews r2: red-team 87, correctness 92 (round 1: 68, 88; ReDoS fixed). 141 tests; live blueprint flags only 2 refuted variants. Committed `0faab45`; synced and pushed 2026-10-29 to `behavioral` `cacb58d` (review waived: byte-identical copy), BDD `theory-v2-edits` `9685b8e` and `bdm_bic` `93de622` (docs only; no theory tooling). Session log `2026-10-22_orientation-and-record-backlog.md` §6.
 - [x] 2026-10-28 — **BDD and `bdm_bic` synced with the instruction-budget changes** (from `behavioral` `2c816cf`; gates pass). BDD: `5dd2de7`, merged into `theory-v2-edits` as `50f61f1` and pushed; it reaches BDD `main` with that branch. `bdm_bic`: `a9f0023` on `main`, pushed. Always-loaded instructions: BDD 153.2k → 94.2k, `bdm_bic` 148.4k → 89.4k. Session log `2026-10-22_orientation-and-record-backlog.md` §5.
 
-- [x] 2026-10-22 — **Records caught up**: CHANGELOG [Unreleased] and README brought current; stale plan headers closed (modernize, port-mandatory-review, infra survey, context-tightening) and 2026-09 added to the plans index; catch-up survey `quality_reports/reviews/2026-10-22_repo-catch-up-survey.md`; BDD handover plan written. Session log `2026-10-22_orientation-and-record-backlog.md`.
+- [x] 2026-10-22 — **Records caught up**: CHANGELOG [Unreleased] and README brought current; stale plan headers closed (modernize, port-mandatory-review, infra survey, context-tightening) and 2026-09 added to the plans index; catch-up survey `quality_reports/reviews/archive/2026-10-22_repo-catch-up-survey.md`; BDD handover plan written. Session log `2026-10-22_orientation-and-record-backlog.md`.
 - [x] 2026-10-14 — **Modernize Track A complete**: steps 3–5 (`behavioral` synced, BDD and `bdm_bic` refreshed, propagation retired); steps 1–2 were 2026-09-16. Session log §19, §21–§23.
 - [x] 2026-10-19 — **`behavioral` synced with the instruction-budget changes** (`2c816cf`, pushed): 38 Class A files copied; quality, workflow, orchestrator, verifier and new-project merged by hand, keeping behavioral's weights, dispatch rows and pre-registration gate. Session log §30.
 - [x] 2026-10-19 — **Always-loaded instructions cut from 165.8k to 103.4k chars** (limit 150k): on-demand detail moved verbatim to 13 references, two rules path-scoped, no behavioural rule removed (reviews r2: 87, 92, 91). Critic agent files made the authoritative deduction tables (compile/run failure -100); `agents.md` § 3 made the authoritative escalation routing. Session log §26–§29.
-- [x] 2026-10-15 — **BDD Python environments settled** (owner): the analysis stays in `requirements.txt` (Mac, `myvenv`); the theory checks use the root `.venv`, pinned in full in `theory/requirements-theory.txt` (BDD `8727073`). That file already pinned sympy; the 2026-10-14 note saying otherwise was wrong.
-- [x] 2026-10-15 — **BDD theory: the 13 `proved` variants verified.** 9 checked (3 after self-contained rewrites); 3 refuted on reachability or attainment and repaired by owner choice (`-beta-bernoulli-cap`, `-threshold-loss-reach`, `-location-loss-value`, all checked); det-variance superseded by `-2` (checked). No node left at `proved`. Session log §25.
-- [x] 2026-10-14 — **BDD theory: all 7 conjecture claims settled.** Checked as written: `lem:var0`, `prop:seq-vs-commit-bias`, `prop:cogcons-wedge`, `prop:commit-vs-seq-size`, `cor:gap-rank`. Repaired with the owner's approval, then checked: `prop:gap-closure` → `prop:gap-closure-pos` (n ≥ 1), `prop:commit-cogcons` → `prop:commit-cogcons-grid` (grid benchmark). Validator PASS (54 nodes).
-- [x] 2026-10-14 — **lean_check `card_fields` ignores comments and fences**, matching `blueprint_check` (review 88/100).

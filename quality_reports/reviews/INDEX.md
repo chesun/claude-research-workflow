@@ -6,6 +6,10 @@ When writing a new review, consult this index first. If an `Active` entry exists
 
 ---
 
+## 2026-12
+
+- [2026-12-21_repo-catch-up-survey.md](2026-12-21_repo-catch-up-survey.md) — repo state brief (supersedes 2026-10-22's, archived); state after the 2026-11-01 Mac session, open work, record drift, suggested order of work, Active
+
 ## 2026-11
 
 - [2026-11-01_adr-0008-voice-argument_verify_review.md](2026-11-01_adr-0008-voice-argument_verify_review.md) — ADR-0008 and voice argument-level docs, verify round 2, 87, Active (Mediums and Lows fixed, session log §9)
@@ -23,7 +27,6 @@ When writing a new review, consult this index first. If an `Active` entry exists
 
 - [2026-10-28_verify-input-cross-proof-r2_red-team_review.md](2026-10-28_verify-input-cross-proof-r2_red-team_review.md) — `verify-input` cross-proof refusal r2, red-team, 87, Active (round 1, 68, archived)
 - [2026-10-28_verify-input-cross-proof-r2_correctness_review.md](2026-10-28_verify-input-cross-proof-r2_correctness_review.md) — `verify-input` cross-proof refusal r2, correctness, 92, Active (round 1, 88, archived)
-- [2026-10-22_repo-catch-up-survey.md](2026-10-22_repo-catch-up-survey.md) — repo state brief (supersedes 2026-10-11's); arc since September, open work, record drift, Active
 - [2026-10-19_instruction-budget-r2_consistency_review.md](2026-10-19_instruction-budget-r2_consistency_review.md) — instruction budget r2 (16 rules, CLAUDE.md, file-classes), consistency, 87, Active
 - [2026-10-19_instruction-budget-r2_bloat_review.md](2026-10-19_instruction-budget-r2_bloat_review.md) — instruction budget r2 (always-loaded set), bloat, 91, Active
 - [2026-10-19_instruction-budget-r2-references_correctness_review.md](2026-10-19_instruction-budget-r2-references_correctness_review.md) — instruction budget r2 (13 references, 3 agent/skill files), correctness, 92, Active
