@@ -57,7 +57,20 @@ Survey the repo, review the relevant session logs, and report the status and wha
 
 ## 7. Next steps (proposed, awaiting the owner)
 
-1. One hand-sync pass to `behavioral`, BDD and `bdm_bic`: the voice template files and the proof-rewrite route docs.
+1. Copy the proof-rewrite route docs to `behavioral`, BDD and `bdm_bic` (three files; `bdm_bic` takes two).
 2. Voice acceptance checks A2–A7, with A4s and A5s.
 3. Model-routing read-out, once the owner says that the voice build counts as done.
 4. `git pull` in `~/.claude/voice` on the Mac.
+
+## 8. Voice template files synced to `behavioral`, BDD and `bdm_bic`
+
+- **Owner request:** sync the voice template files to the other repos. The proof-rewrite route docs were not part of the request and stay in Up Next.
+- **Change set:** `git diff c8ad95e main`, the five voice commits (`a32c2fe` to `8e6a7a0`). It holds 9 Class A files under `.claude/`, 2 Class B files (`.claude/agents/writer.md`, `.claude/skills/review/SKILL.md`), `CHANGELOG.md`, two `docs/` pages, `CLAUDE.md` and the ADRs. The ADRs are Class D and were not copied.
+- **Check before the copy:** in all three targets, each Class A file held main's version from before the voice commits, or did not exist. BDD and `bdm_bic` held `behavioral`'s version of the two Class B files. So no target had a local change to keep.
+- **`behavioral` (`4f8d2e9`, pushed):**
+  - Class A: main's version of the 9 `.claude` files, the two `docs/` pages and `CHANGELOG.md`. After staging, none differs from main.
+  - Class B: three-way merge from `c8ad95e`. `writer.md` merged cleanly. The review skill had one conflict, in the comprehensive review list: the overlay's `designer-critic` line is kept, and the `writer-critic` line takes the voice wording.
+  - `CLAUDE.md` (Class D, cherry-pick): the `/voice-profile` row in the skills table, without ADR numbers, since a project numbers its own ADRs.
+- **BDD (`2cd9bfe`, on `main`, pushed) and `bdm_bic` (`264731a`, on `main`, pushed):** the 11 `.claude` files from `behavioral` `4f8d2e9`, byte-identical after staging, and the same `CLAUDE.md` row. Both trees were clean and level with their remotes before the change. `CHANGELOG.md` and `docs/` were left alone, as in the earlier project syncs, which covered `.claude/` only.
+- **Checks:** agent lint PASS (49 files) in all three. No pointer to a `.claude` file in a changed file fails to resolve. No employer name in any staged diff. Always-loaded project instructions: `behavioral` 90.7k characters, BDD 94.4k, `bdm_bic` 89.5k. The hook suites were not run, since no hook changed.
+- **No independent review:** file copies of content reviewed on main, two small merges and one table row (docs, advisory class, ADR-0002).
