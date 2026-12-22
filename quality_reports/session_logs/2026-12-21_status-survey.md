@@ -74,3 +74,32 @@ Survey the repo, review the relevant session logs, and report the status and wha
 - **BDD (`2cd9bfe`, on `main`, pushed) and `bdm_bic` (`264731a`, on `main`, pushed):** the 11 `.claude` files from `behavioral` `4f8d2e9`, byte-identical after staging, and the same `CLAUDE.md` row. Both trees were clean and level with their remotes before the change. `CHANGELOG.md` and `docs/` were left alone, as in the earlier project syncs, which covered `.claude/` only.
 - **Checks:** agent lint PASS (49 files) in all three. No pointer to a `.claude` file in a changed file fails to resolve. No employer name in any staged diff. Always-loaded project instructions: `behavioral` 90.7k characters, BDD 94.4k, `bdm_bic` 89.5k. The hook suites were not run, since no hook changed.
 - **No independent review:** file copies of content reviewed on main, two small merges and one table row (docs, advisory class, ADR-0002).
+
+## 9. Proof-rewrite route docs copied to `behavioral`, BDD and `bdm_bic`
+
+- **Owner request:** do the proof-rewrite copy and the voice acceptance checks.
+- **Files (Class A, from `c8ad95e`):** `.claude/skills/theory/SKILL.md`, `.claude/agents/theorist.md`, `templates/theory/blueprint-node.md`. `bdm_bic` has no `templates/theory/`, so it took the first two.
+- **Check before the copy:** each target file was an untouched upstream copy, and each tree was clean and level with its remote.
+- **Result, all pushed:** `behavioral` `5e94b8d`, BDD `3c9dde5`, `bdm_bic` `7dc1032`. Each staged file is byte-identical to main's. Agent lint PASS (49 files) in all three.
+
+## 10. Voice acceptance checks (plan `2026-10-29_voice-preservation.md`)
+
+All check material is in the session scratch directory. No excerpt, draft or report of these checks is in any repository.
+
+- **A2 (Tier 1), PASS.** A scratch script compared every 8-word run of the 25 corpus extracts with the tracked files of this repo's `main` (434 files) and `behavioral` (283 files), and with the 12 synced files in BDD and in `bdm_bic`.
+  - The plan's spot check (20 random runs per extract, fixed seed): 0 hits in all four.
+  - The exhaustive comparison: 5 hits on `main` and 69 on `behavioral`, none in the two projects. Every hit is a significance-star legend, a run of digits, or the title of a third-party paper in `behavioral`'s reading list that a corpus reference list also names. None is corpus prose.
+- **A3 (Tier 1), PASS.** `profile.md` has one carve-out row, R4, which is on the reference's list and is not a floor row. `slides.md` has none. One stale field was found: `slides.md` still carried an empty `avoid_vocab`, which ADR-0008 removed from the schema. It was deleted (private repo `d208300`).
+- **A7 (Tier 1), PASS.** The voice commits (`c8ad95e..main`) change no file under `.claude/hooks/`, `bin/` or `.githooks/`, and not `.claude/settings.json`.
+- **A6 (Tier 2), PASS.** One own paragraph with a whitelisted frame and a single calibrated hedge, with three floor patterns planted (S1, L1, M1). `writer` in humanizer mode, audit, flagged all three planted rows (M1 once, S1 five times, L1 four times). It spared the whitelisted frame under `signature_vocab` and the single hedge under the R4 carve-out. It did not edit the target.
+- **Owner decisions for the judgment checks (2026-12-21):**
+  - A4 uses three corpus paragraphs that neither the profile nor the notes quote. No paragraph was held out of the builds, so the build has counted these paragraphs. That makes the test easier than a true hold-out.
+  - A5 uses three outlines taken from the latest full draft of the BDD paper (facts only).
+  - A5s runs on three slide outlines from the same paper. A4s waits for a comparison deck (another author's deck, or a deck of the owner's made with AI help).
+- **A4 (Tier 3), PASS at 2 of 3.** Three trials: an introduction, a design and a results paragraph. Each trial gave a fresh agent on the session model only `profile.md` and three excerpts in random order: the owner's paragraph, the matching passage of the latest full AI-assisted draft of the same project, and a paragraph by another author from a style model. All excerpts were made uniform (plain text, citations replaced by a token). The key stayed in a separate scratch folder.
+  - Ranks of the owner's paragraph: 2nd (introduction, medium confidence), 1st (design, medium), 1st (results, high).
+  - The miss: the judge ranked the AI-assisted contribution paragraph first. It matched more of the profile's 4-of-4 traits than the owner's contribution paragraph did. Reported, not retried.
+  - The other author's paragraph was ranked last in all three trials.
+  - Limit: the paragraphs were inside the build (owner decision above), so the result is weaker than a hold-out test.
+- **A5 and A5s drafts:** six `writer` runs and six `storyteller` runs, each outline drafted once with the profile and once without. All six slide drafts compiled. The pairs are in random order, with the keys in separate scratch folders. The owner's picks decide both checks.
+- **Cost of the judgment checks:** 16 agents (1 humanizer audit, 3 judges, 6 writers, 6 storytellers), about 1.3 million agent tokens.

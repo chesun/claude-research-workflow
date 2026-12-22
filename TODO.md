@@ -10,7 +10,6 @@ Project-wide tracker per `.claude/rules/todo-tracking.md`. Details live in plans
 
 ## Up Next
 
-- [ ] **Copy the proof-rewrite route docs to `behavioral`, BDD and `bdm_bic`** once committed here (Class A: `.claude/skills/theory/SKILL.md`, `.claude/agents/theorist.md`, `templates/theory/blueprint-node.md`; `bdm_bic` has no template). Unblocked: BDD's `lem:band` session is committed and merged (BDD `00fba7d`, 2026-10-29). The voice template copy of 2026-12-21 did not include these three files.
 - [ ] **card-auditor review point (ADR-0005 item 3):** after five audited nodes, count the auditor's catches and false alarms in the session log; the owner decides whether it stays. Audited so far: 1 (`prop:nstar-interior-ac`, 2026-10-14, FAITHFUL, agreed with the owner).
 
 ## Waiting On
@@ -41,6 +40,7 @@ Project-wide tracker per `.claude/rules/todo-tracking.md`. Details live in plans
 
 ## Done (recent)
 
+- [x] 2026-12-21 — **Proof-rewrite route docs copied to `behavioral`, BDD and `bdm_bic`** (Class A, byte-identical to main): `behavioral` `5e94b8d`, BDD `3c9dde5`, `bdm_bic` `7dc1032` (two files; it has no theory template); all pushed. Session log `2026-12-21_status-survey.md` §9.
 - [x] 2026-12-21 — **Voice template files synced to `behavioral`, BDD and `bdm_bic`** (ADR-0006/7/8): `behavioral` `4f8d2e9` (12 Class A copies, `writer.md` and the review skill merged by hand, one `CLAUDE.md` row), BDD `2cd9bfe` and `bdm_bic` `264731a` (11 `.claude` files from `behavioral`, one `CLAUDE.md` row each); all pushed; agent lint PASS in all three. Session log `2026-12-21_status-survey.md` §8.
 - [x] 2026-12-21 — **Voice profiles rebuilt and owner-approved** with five new sources (1 own paper for style and word choice only, 4 style models): a sentence-level trait now needs 3 of 4 papers; targets 1 and 5 sharpened; six targets added (four for a theory section, alternatives ruled out by design, a conclusion with numbered implications); private repo `dcfcdc9`, pushed. Session log `2026-12-21_status-survey.md` §6.
 - [x] 2026-12-21 — **Laptop caught up and surveyed**: `main` and the private voice repo fast-forwarded to the 2026-11-01 Mac state (`7a5dab4`, `c1a9b73`); bin suites pass; survey `quality_reports/reviews/2026-12-21_repo-catch-up-survey.md`. Session log `2026-12-21_status-survey.md`.
