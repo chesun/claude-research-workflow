@@ -103,3 +103,8 @@ All check material is in the session scratch directory. No excerpt, draft or rep
   - Limit: the paragraphs were inside the build (owner decision above), so the result is weaker than a hold-out test.
 - **A5 and A5s drafts:** six `writer` runs and six `storyteller` runs, each outline drafted once with the profile and once without. All six slide drafts compiled. The pairs are in random order, with the keys in separate scratch folders. The owner's picks decide both checks.
 - **Cost of the judgment checks:** 16 agents (1 humanizer audit, 3 judges, 6 writers, 6 storytellers), about 1.3 million agent tokens.
+- **Session interrupted** by a restart of the laptop before the owner's picks. Nothing was lost: the scratch material, the keys and all repos were intact on 2026-12-23. The record so far was committed and pushed (`cb7325e`).
+- **A5 (Tier 3, owner), PASS at 3 of 3 (2026-12-23).** The owner read the three paragraph pairs without the key and picked the with-profile draft in each: introduction, design and results. Owner remark on the introduction pair: the picked draft is still not quite how the owner would have written it.
+- **A5s (Tier 3, owner), PASS at 2 of 3 (2026-12-23).** The owner picked the with-profile draft for the design slides and the main-result slides, and saw no clear difference for the motivation slides, which counts as a miss.
+- **A4s: not run.** It waits for a comparison deck.
+- **Summary:** A2, A3, A6 and A7 pass. A4 passes at 2 of 3, on in-build paragraphs. A5 passes at 3 of 3. A5s passes at 2 of 3. Open: A4s, and the owner's remark on the introduction pair.
