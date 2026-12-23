@@ -108,3 +108,14 @@ All check material is in the session scratch directory. No excerpt, draft or rep
 - **A5s (Tier 3, owner), PASS at 2 of 3 (2026-12-23).** The owner picked the with-profile draft for the design slides and the main-result slides, and saw no clear difference for the motivation slides, which counts as a miss.
 - **A4s: not run.** It waits for a comparison deck.
 - **Summary:** A2, A3, A6 and A7 pass. A4 passes at 2 of 3, on in-build paragraphs. A5 passes at 3 of 3. A5s passes at 2 of 3. Open: A4s, and the owner's remark on the introduction pair.
+
+## 11. Owner corrections from the introduction pair (2026-12-23)
+
+- **Input:** the owner rewrote the with-profile draft of the introduction paragraph and said that the rewrite is closer to their own writing, but not yet right.
+- **Comparison:** the owner kept all 8 sentences, their order and their connectors, and changed 8 phrases. Every change is a change of word choice or of the form of one phrase. 5 of the 8 changed phrases came from the outline written for the check, which both drafts had copied. 1 came from the `writer`, and 2 were mixed. 2 of the 8 edits return to the wording of the draft without the profile.
+- **Reading:** the profile's sentence-level traits held. The gap was that the profile had no line telling the `writer` to restate an outline in the standard terms of the field.
+- **Owner decision (AskUserQuestion):** all seven proposed lines adopted. Four cover word choice: the standard term of the field, no unneeded modifier in an introduction, no label before its definition, and the pronoun for a single agent in the model. Three cover phrase form: the central idea named after its colon, the method as a sentence-opening frame, and one listed phrase.
+- **Profile change (private repo, `08c6a0b`, pushed):** seven lines in `profile.md`, each labelled `deliberate` with the note "owner correction, 2026-12-23". Each rests on one paragraph, below the 3-of-4 rule, so none enters the whitelist or the carve-out rows. `built` is now 2026-12-23. The evidence record is a new note in the private repo. The schema needed no change: `deliberate` is its own label for an owner rule.
+- **Checks before the private commit:** no PDF or Office file staged, employer-name hits 0, the repo is not public (the unauthenticated API returns 404), pre-push guard clean.
+- **Not done:** no new draft was made with the corrected profile. A test on the same paragraph would be in-sample. A test on a new outline needs the owner's reading.
+- **Lesson for the next check:** write the outline in the paper's own terms. An outline in plain-word paraphrase puts the paraphrase into both drafts.
